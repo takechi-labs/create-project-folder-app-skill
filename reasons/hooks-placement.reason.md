@@ -2,7 +2,7 @@
 sources:
   S1:
     name: "Agentのハーネス設計の素案"
-    url: "https://app.notion.com/p/3a6f2fd6925e81d1ad9ae2a79c86e13c"
+    url: "https://github.com/takechi-labs/jayt-knowledgebase-shared/blob/main/deliverable/Agentのハーネス設計の素案.md"
     checked: "2026-12-07"
 ---
 
